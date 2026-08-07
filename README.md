@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hi 👋, Yusuf akıllı </h1>
+<h1 align="center">Hi 👋, I am Yusuf akıllı </h1>
 <h3 align="center">A passionate fullstack developer from turkey</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=swalex196&label=Profile%20views&color=940000&style=flat-square" alt="swalex196" /> </p>
