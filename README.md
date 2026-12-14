@@ -1,6 +1,6 @@
 <div align="center">
 
-![Yusuf Akıllı — Software Developer](assets/banner.svg)
+![Yusuf Akıllı — Software Engineer](assets/banner.svg)
 
 **Web, mobil ve yapay zeka projeleri geliştiriyorum.**
 *I build web, mobile and AI projects.*
