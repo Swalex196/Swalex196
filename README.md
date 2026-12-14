@@ -19,7 +19,7 @@
 
 | Proje | Açıklama | Teknoloji |
 |---|---|---|
-| [**PhishGuard**](https://github.com/Swalex196/PhishGuard) | Phishing detection project | Python, Jupyter |
+| [**PhishGuard**](https://github.com/Swalex196/PhishGuard) | Phishing URL detection on 235K URLs: URL-only vs. page-content features, tree & ensemble models (data mining final project) | Python, scikit-learn, Jupyter |
 | [**cebellezi-ai**](https://github.com/Swalex196/cebellezi-ai) | Smart financial dashboard with an OCR receipt scanner | React, TypeScript, Node.js, MongoDB, FastAPI |
 | [**ggyme**](https://github.com/Swalex196/ggyme) | Cross-platform gym & workout app | Flutter, Dart |
 | [**32-model-ai**](https://github.com/Swalex196/32-model-ai) | Health-risk prediction dashboard serving 32 ML models | Python, scikit-learn, Streamlit |
