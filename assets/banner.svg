@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Yusuf Akıllı — Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#101a2e"/>
+      <stop offset="1" stop-color="#0b2a2f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="1" r="0.55">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="round"><rect width="1280" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .name{font:700 76px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;letter-spacing:-1px}
+    .role{font:500 28px 'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#accent)}
+    .code{font:400 20px 'Consolas','Courier New',monospace;fill:#8b949e}
+    .k{fill:#ff7b72}.s{fill:#a5d6ff}.f{fill:#d2a8ff}
+    .cursor{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-8px)}}
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="340" fill="url(#bg)"/>
+    <rect width="1280" height="340" fill="url(#grid)"/>
+    <rect width="1280" height="340" fill="url(#glow1)"/>
+    <rect width="1280" height="340" fill="url(#glow2)"/>
+    <rect x="70" y="86" width="6" height="150" rx="3" fill="url(#accent)"/>
+    <text x="100" y="150" class="name">Yusuf Akıllı</text>
+    <text x="102" y="200" class="role">Software Developer  ·  Web  ·  Mobile  ·  AI</text>
+    <text x="102" y="250" class="code"><tspan class="k">const</tspan> builder = { <tspan class="f">github</tspan>: <tspan class="s">"Swalex196"</tspan> }<tspan class="cursor" fill="#58a6ff">▌</tspan></text>
+    <g class="float" opacity="0.9">
+      <rect x="930" y="70" width="270" height="190" rx="14" fill="#0d1117" fill-opacity="0.75" stroke="#30363d"/>
+      <circle cx="954" cy="92" r="6" fill="#ff5f56"/><circle cx="976" cy="92" r="6" fill="#ffbd2e"/><circle cx="998" cy="92" r="6" fill="#27c93f"/>
+      <text x="954" y="136" class="code" style="font-size:17px"><tspan class="k">import</tspan> { web } <tspan class="k">from</tspan></text>
+      <text x="954" y="164" class="code" style="font-size:17px"><tspan class="s">'react'</tspan>; <tspan class="k">import</tspan> ai</text>
+      <text x="954" y="192" class="code" style="font-size:17px"><tspan class="k">from</tspan> <tspan class="s">'python'</tspan>; <tspan class="f">ship</tspan>()</text>
+      <rect x="954" y="214" width="150" height="8" rx="4" fill="url(#accent)" opacity="0.8"/>
+    </g>
+  </g>
+</svg>
