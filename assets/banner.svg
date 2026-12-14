@@ -21,5 +21,6 @@
 <rect x="70" y="100" width="6" height="170" rx="3" fill="url(#accent)"/>
 <text x="100" y="170" class="name">Yusuf Akıllı</text>
 <text x="102" y="222" class="role">Software Engineer</text>
-<text x="102" y="268" class="code"><tspan fill="#ff7b72">const</tspan> stack = [<tspan fill="#a5d6ff">"JS"</tspan>, <tspan fill="#a5d6ff">"Python"</tspan>, <tspan fill="#a5d6ff">"C#"</tspan>, <tspan fill="#a5d6ff">"Dart"</tspan>, <tspan fill="#a5d6ff">"C++"</tspan>]<tspan class="cur" fill="#58a6ff">▌</tspan></text>
+<text x="102" y="268" class="code" style="font-size:19px"><tspan fill="#ff7b72">const</tspan> languages = [<tspan fill="#a5d6ff">"C"</tspan>, <tspan fill="#a5d6ff">"C++"</tspan>, <tspan fill="#a5d6ff">"C#"</tspan>, <tspan fill="#a5d6ff">"Python"</tspan>, <tspan fill="#a5d6ff">"JS"</tspan>, <tspan fill="#a5d6ff">"TS"</tspan>, <tspan fill="#a5d6ff">"Dart"</tspan>,</text>
+<text x="102" y="296" class="code" style="font-size:19px">  <tspan fill="#a5d6ff">"PHP"</tspan>, <tspan fill="#a5d6ff">"Lua"</tspan>, <tspan fill="#a5d6ff">"HTML"</tspan>, <tspan fill="#a5d6ff">"CSS"</tspan>, <tspan fill="#d2a8ff">...more</tspan>]<tspan class="cur" fill="#58a6ff">▌</tspan></text>
 </g></svg>

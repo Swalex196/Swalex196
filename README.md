@@ -2,8 +2,8 @@
 
 ![Yusuf Akıllı — Software Engineer](assets/banner.svg)
 
-**Web, mobil ve yapay zeka projeleri geliştiriyorum.**
-*I build web, mobile and AI projects.*
+**Yazılım mühendisi — onlarca farklı dilde kod yazdım; web, mobil, masaüstü ve yapay zeka projeleri geliştiriyorum.**
+*Software engineer — polyglot developer building web, mobile, desktop and AI projects.*
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -30,7 +30,7 @@
 
 ## 🛠️ Teknolojiler / Tech
 
-- **Languages:** JavaScript, TypeScript, Python, C#, Dart, C/C++
+- **Languages:** C, C++, C#, Python, JavaScript, TypeScript, Dart, PHP, Lua, HTML/CSS — and many more
 - **Frontend & mobile:** React, Vite, Tailwind CSS, Flutter
 - **Backend & data:** Node.js, Express, MongoDB, Socket.io, FastAPI
 - **AI / ML:** pandas, scikit-learn, Streamlit, Plotly
